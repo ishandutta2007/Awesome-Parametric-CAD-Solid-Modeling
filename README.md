@@ -176,6 +176,7 @@ The following list contains open-source solid modeling applications, programmati
 
 - **[Salome Platform](https://salome-platform.org)**: Open-source industrial pre- and post-processing CAD/CAE environment integrating the OpenCascade `Shaper` parametric module with advanced finite-element meshing (`SMESH`).
 - **[KiCad 3D Kernel](https://gitlab.com/kicad/code/kicad)**: Embedded OpenCascade solid modeling pipeline inside KiCad for rendering accurate 3D PCB models and exporting mechanical enclosure STEP files.
+- **[openSolid](https://github.com/winterlzd/openSolid)**: Desktop parametric CAD prototype with a Python SDK for generating part variants, checking solid geometry and exporting STEP files through its headless CLI.
 - **Model Context Protocol (MCP) CAD Servers**: Emerging AI bridges enabling LLMs to execute deterministic CAD operations via FreeCAD Python, build123d scripts, and SolidCraft APIs.
 
 ---
